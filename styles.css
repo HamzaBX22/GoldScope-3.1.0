@@ -197,7 +197,8 @@ h2 {
 .price-value.large {
     font-size: 2.5rem;
     margin-bottom: var(--spacing-xs);
-    text-shadow: 0 4px 24px rgba(255, 255, 255, 0.1);
+    color: var(--gold-primary);
+    text-shadow: 0 4px 24px rgba(212, 175, 55, 0.2);
 }
 
 .price-value.medium {
